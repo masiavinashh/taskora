@@ -1,0 +1,34 @@
+import { Component } from '@angular/core';
+import { RouterLink, RouterLinkActive } from '@angular/router';
+
+@Component({
+  selector: 'app-sidebar',
+  standalone: true,
+  imports: [
+    RouterLink,
+    RouterLinkActive
+  ],
+  templateUrl: './sidebar.html',
+  styleUrl: './sidebar.css'
+})
+export class Sidebar {
+
+  menuItems = [
+    {
+      label: 'Dashboard',
+      icon: '▦',
+      route: '/dashboard'
+    },
+    {
+      label: 'My Tasks',
+      icon: '✓',
+      route: '/tasks'
+    },
+    {
+      label: 'Projects',
+      icon: '▣',
+      route: '/projects'
+    },
+  ];
+
+}

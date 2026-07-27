@@ -1,0 +1,198 @@
+<header class="navbar">
+
+  <!-- BRAND -->
+
+  <a
+    routerLink="/dashboard"
+    class="brand"
+    (click)="closeProfileMenu()">
+
+    <div class="brand-logo">
+      T
+    </div>
+
+    <div class="brand-text">
+
+      <strong>
+        Taskora
+      </strong>
+
+      <span>
+        Task Management
+      </span>
+
+    </div>
+
+  </a>
+
+
+  <!-- RIGHT SECTION -->
+
+  <div class="navbar-actions">
+
+
+    <!-- QUICK CREATE -->
+
+    <a
+      routerLink="/tasks/new"
+      class="quick-create"
+      (click)="closeProfileMenu()">
+
+      <span class="plus-icon">
+        +
+      </span>
+
+      <span>
+        New Task
+      </span>
+
+    </a>
+
+
+    <!-- NOTIFICATION -->
+
+    <button
+      type="button"
+      class="icon-button"
+      title="Notifications">
+
+      <span class="notification-icon">
+        🔔
+      </span>
+
+      <span class="notification-dot">
+      </span>
+
+    </button>
+
+
+    <!-- PROFILE -->
+
+    <div class="profile-wrapper">
+
+
+      <button
+        type="button"
+        class="profile-button"
+        (click)="toggleProfileMenu()">
+
+        <div class="avatar">
+          A
+        </div>
+
+        <div class="profile-info">
+
+          <strong>
+            Admin User
+          </strong>
+
+          <span>
+            Administrator
+          </span>
+
+        </div>
+
+        <span
+          class="dropdown-arrow"
+          [class.open]="isProfileMenuOpen">
+
+          ▼
+
+        </span>
+
+      </button>
+
+
+      <!-- PROFILE DROPDOWN -->
+
+      @if (isProfileMenuOpen) {
+
+        <div class="profile-menu">
+
+
+          <div class="menu-user">
+
+            <div class="large-avatar">
+              A
+            </div>
+
+            <div>
+
+              <strong>
+                Admin User
+              </strong>
+
+              <span>
+                admin@taskora.com
+              </span>
+
+            </div>
+
+          </div>
+
+
+          <div class="menu-divider">
+          </div>
+
+
+          <a
+            routerLink="/profile"
+            class="menu-item"
+            (click)="closeProfileMenu()">
+
+            <span>
+              👤
+            </span>
+
+            <span>
+              My Profile
+            </span>
+
+          </a>
+
+
+          <a
+            routerLink="/dashboard"
+            class="menu-item"
+            (click)="closeProfileMenu()">
+
+            <span>
+              ⚙
+            </span>
+
+            <span>
+              Settings
+            </span>
+
+          </a>
+
+
+          <div class="menu-divider">
+          </div>
+
+
+          <button
+            type="button"
+            class="menu-item logout-item"
+            (click)="logout()">
+
+            <span>
+              ↪
+            </span>
+
+            <span>
+              Logout
+            </span>
+
+          </button>
+
+
+        </div>
+
+      }
+
+    </div>
+
+  </div>
+
+</header>

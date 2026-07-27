@@ -1,0 +1,119 @@
+.task-card {
+  padding: 22px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+}
+
+.task-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.task-header h3 {
+  margin: 0 0 6px;
+  color: #172033;
+  font-size: 17px;
+}
+
+.project {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.priority,
+.status {
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.priority.high {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.priority.medium {
+  background: #fef3c7;
+  color: #d97706;
+}
+
+.priority.low {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.description {
+  margin: 15px 0;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.task-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.due-date {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.status.completed {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.status.progress {
+  background: #dbeafe;
+  color: #2563eb;
+}
+
+.status.pending {
+  background: #f1f5f9;
+  color: #64748b;
+}
+
+.actions {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+
+.view-button,
+.edit-button,
+.complete-button,
+.delete-button {
+  padding: 7px 11px;
+  border: none;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.view-button {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.edit-button {
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.complete-button {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.delete-button {
+  background: #fee2e2;
+  color: #dc2626;
+}

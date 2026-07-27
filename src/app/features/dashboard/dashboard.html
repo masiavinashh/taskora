@@ -1,0 +1,407 @@
+<div class="dashboard">
+
+  <!-- PAGE HEADER -->
+
+  <section class="dashboard-header">
+
+    <div class="header-content">
+
+      <span class="eyebrow">
+        WORKSPACE OVERVIEW
+      </span>
+
+      <h1>
+        Welcome back 👋
+      </h1>
+
+      <p>
+        Here's what's happening with your tasks and projects today.
+      </p>
+
+    </div>
+
+    <div class="header-actions">
+
+      <button
+        type="button"
+        class="refresh-button"
+        (click)="refreshDashboard()">
+
+        ↻
+        Refresh
+
+      </button>
+
+      <a
+        routerLink="/tasks/new"
+        class="primary-button">
+
+        +
+        New Task
+
+      </a>
+
+    </div>
+
+  </section>
+
+
+  <!-- STATISTICS -->
+
+  <section class="stats-grid">
+
+    <div class="stat-card">
+
+      <div class="stat-icon blue">
+        ✓
+      </div>
+
+      <div class="stat-content">
+
+        <span>
+          Total Tasks
+        </span>
+
+        <strong>
+          {{ dashboardStats.totalTasks }}
+        </strong>
+
+        <small>
+          All tasks
+        </small>
+
+      </div>
+
+    </div>
+
+
+    <div class="stat-card">
+
+      <div class="stat-icon green">
+        ✓
+      </div>
+
+      <div class="stat-content">
+
+        <span>
+          Completed
+        </span>
+
+        <strong>
+          {{ dashboardStats.completedTasks }}
+        </strong>
+
+        <small>
+          Tasks completed
+        </small>
+
+      </div>
+
+    </div>
+
+
+    <div class="stat-card">
+
+      <div class="stat-icon orange">
+        ◷
+      </div>
+
+      <div class="stat-content">
+
+        <span>
+          In Progress
+        </span>
+
+        <strong>
+          {{ dashboardStats.inProgressTasks }}
+        </strong>
+
+        <small>
+          Active tasks
+        </small>
+
+      </div>
+
+    </div>
+
+
+    <div class="stat-card">
+
+      <div class="stat-icon purple">
+        ▦
+      </div>
+
+      <div class="stat-content">
+
+        <span>
+          Active Projects
+        </span>
+
+        <strong>
+          {{ dashboardStats.activeProjects }}
+        </strong>
+
+        <small>
+          {{ dashboardStats.totalProjects }} total projects
+        </small>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- MAIN CONTENT -->
+
+  <section class="dashboard-grid">
+
+
+    <!-- RECENT TASKS -->
+
+    <div class="dashboard-card">
+
+      <div class="card-header">
+
+        <div>
+
+          <h2>
+            Recent Tasks
+          </h2>
+
+          <p>
+            Your latest work items
+          </p>
+
+        </div>
+
+        <a
+          routerLink="/tasks"
+          class="view-link">
+
+          View All →
+
+        </a>
+
+      </div>
+
+
+      <div class="task-list">
+
+        @for (task of recentTasks; track task.id) {
+
+          <div class="task-item">
+
+            <span
+              class="status-dot"
+              [class.completed]="task.status === 'completed'"
+              [class.in-progress]="task.status === 'in-progress'"
+              [class.pending]="task.status === 'pending'">
+            </span>
+
+            <div class="task-info">
+
+              <strong>
+                {{ task.title }}
+              </strong>
+
+              <span>
+                {{ task.status }}
+              </span>
+
+            </div>
+
+            <a
+              [routerLink]="['/tasks', task.id]"
+              class="task-link">
+
+              View
+
+            </a>
+
+          </div>
+
+        }
+
+      </div>
+
+    </div>
+
+
+    <!-- PROJECTS -->
+
+    <div class="dashboard-card">
+
+      <div class="card-header">
+
+        <div>
+
+          <h2>
+            Projects
+          </h2>
+
+          <p>
+            Your active projects
+          </p>
+
+        </div>
+
+        <a
+          routerLink="/projects"
+          class="view-link">
+
+          View All →
+
+        </a>
+
+      </div>
+
+
+      <div class="project-list">
+
+        @for (project of projects; track project.id) {
+
+          <div class="project-item">
+
+            <div class="project-icon">
+              {{ project.name.charAt(0) }}
+            </div>
+
+            <div class="project-info">
+
+              <strong>
+                {{ project.name }}
+              </strong>
+
+              <span>
+                {{ project.status }}
+              </span>
+
+            </div>
+
+            <a
+              [routerLink]="['/projects', project.id]"
+              class="project-link">
+
+              →
+
+            </a>
+
+          </div>
+
+        }
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- QUICK ACTIONS -->
+
+  <section class="quick-actions">
+
+    <h2>
+      Quick Actions
+    </h2>
+
+    <div class="action-grid">
+
+
+      <a
+        routerLink="/tasks/new"
+        class="action-card">
+
+        <span class="action-icon">
+          +
+        </span>
+
+        <span>
+
+          <strong>
+            Create Task
+          </strong>
+
+          <small>
+            Add a new task
+          </small>
+
+        </span>
+
+      </a>
+
+
+      <a
+        routerLink="/projects/new"
+        class="action-card">
+
+        <span class="action-icon">
+          ▦
+        </span>
+
+        <span>
+
+          <strong>
+            New Project
+          </strong>
+
+          <small>
+            Start a new project
+          </small>
+
+        </span>
+
+      </a>
+
+
+      <a
+        routerLink="/tasks"
+        class="action-card">
+
+        <span class="action-icon">
+          ✓
+        </span>
+
+        <span>
+
+          <strong>
+            Manage Tasks
+          </strong>
+
+          <small>
+            View all tasks
+          </small>
+
+        </span>
+
+      </a>
+
+
+      <a
+        routerLink="/projects"
+        class="action-card">
+
+        <span class="action-icon">
+          ◫
+        </span>
+
+        <span>
+
+          <strong>
+            Manage Projects
+          </strong>
+
+          <small>
+            View all projects
+          </small>
+
+        </span>
+
+      </a>
+
+    </div>
+
+  </section>
+
+</div>

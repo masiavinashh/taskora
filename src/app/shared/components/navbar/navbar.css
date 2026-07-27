@@ -1,0 +1,494 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  height: 72px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 28px;
+
+  background: #ffffff;
+
+  border-bottom: 1px solid #e2e8f0;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================
+   BRAND
+========================= */
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  text-decoration: none;
+
+  color: #172033;
+}
+
+.brand-logo {
+  width: 40px;
+  height: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #3563e9;
+
+  color: #ffffff;
+
+  border-radius: 10px;
+
+  font-size: 20px;
+  font-weight: 800;
+
+  box-shadow:
+    0 4px 12px
+    rgba(53, 99, 233, 0.25);
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.brand-text strong {
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.brand-text span {
+  margin-top: 3px;
+
+  color: #94a3b8;
+
+  font-size: 10px;
+  font-weight: 500;
+}
+
+
+/* =========================
+   NAVBAR ACTIONS
+========================= */
+
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+
+/* =========================
+   QUICK CREATE
+========================= */
+
+.quick-create {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  padding: 9px 14px;
+
+  background: #3563e9;
+
+  color: #ffffff;
+
+  border-radius: 8px;
+
+  text-decoration: none;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+.quick-create:hover {
+  background: #2854d8;
+
+  transform: translateY(-1px);
+}
+
+.plus-icon {
+  font-size: 18px;
+  line-height: 1;
+}
+
+
+/* =========================
+   NOTIFICATION
+========================= */
+
+.icon-button {
+  position: relative;
+
+  width: 40px;
+  height: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #f8fafc;
+
+  border: 1px solid #e2e8f0;
+
+  border-radius: 9px;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.icon-button:hover {
+  background: #f1f5f9;
+
+  border-color: #cbd5e1;
+}
+
+.notification-icon {
+  font-size: 16px;
+}
+
+.notification-dot {
+  position: absolute;
+
+  top: 8px;
+  right: 8px;
+
+  width: 6px;
+  height: 6px;
+
+  background: #ef4444;
+
+  border: 2px solid #ffffff;
+
+  border-radius: 50%;
+}
+
+
+/* =========================
+   PROFILE
+========================= */
+
+.profile-wrapper {
+  position: relative;
+}
+
+.profile-button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 5px 8px;
+
+  background: transparent;
+
+  border: none;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease;
+}
+
+.profile-button:hover {
+  background: #f8fafc;
+}
+
+.avatar {
+  width: 38px;
+  height: 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #e0e7ff;
+
+  color: #4338ca;
+
+  border-radius: 50%;
+
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.profile-info {
+  display: flex;
+  flex-direction: column;
+
+  text-align: left;
+}
+
+.profile-info strong {
+  color: #172033;
+
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.profile-info span {
+  margin-top: 3px;
+
+  color: #94a3b8;
+
+  font-size: 10px;
+}
+
+.dropdown-arrow {
+  margin-left: 3px;
+
+  color: #94a3b8;
+
+  font-size: 9px;
+
+  transition:
+    transform 0.2s ease;
+}
+
+.dropdown-arrow.open {
+  transform: rotate(180deg);
+}
+
+
+/* =========================
+   PROFILE MENU
+========================= */
+
+.profile-menu {
+  position: absolute;
+
+  top: calc(100% + 10px);
+
+  right: 0;
+
+  width: 230px;
+
+  padding: 8px;
+
+  background: #ffffff;
+
+  border: 1px solid #e2e8f0;
+
+  border-radius: 12px;
+
+  box-shadow:
+    0 15px 35px
+    rgba(15, 23, 42, 0.12);
+
+  animation:
+    dropdown 0.15s ease;
+}
+
+@keyframes dropdown {
+
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+
+
+/* =========================
+   MENU USER
+========================= */
+
+.menu-user {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  padding: 10px;
+}
+
+.large-avatar {
+  width: 38px;
+  height: 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  background: #e0e7ff;
+
+  color: #4338ca;
+
+  border-radius: 50%;
+
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.menu-user div:last-child {
+  display: flex;
+  flex-direction: column;
+
+  min-width: 0;
+}
+
+.menu-user strong {
+  color: #172033;
+
+  font-size: 12px;
+}
+
+.menu-user span {
+  margin-top: 3px;
+
+  color: #94a3b8;
+
+  font-size: 10px;
+
+  overflow: hidden;
+
+  text-overflow: ellipsis;
+}
+
+
+/* =========================
+   DIVIDER
+========================= */
+
+.menu-divider {
+  height: 1px;
+
+  margin: 6px 4px;
+
+  background: #e2e8f0;
+}
+
+
+/* =========================
+   MENU ITEMS
+========================= */
+
+.menu-item {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  padding: 10px;
+
+  box-sizing: border-box;
+
+  background: transparent;
+
+  border: none;
+
+  border-radius: 7px;
+
+  color: #475569;
+
+  text-decoration: none;
+
+  font-size: 12px;
+
+  text-align: left;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+.menu-item:hover {
+  background: #f8fafc;
+
+  color: #3563e9;
+}
+
+.logout-item {
+  color: #dc2626;
+}
+
+.logout-item:hover {
+  background: #fef2f2;
+
+  color: #dc2626;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 700px) {
+
+  .navbar {
+    padding: 0 16px;
+  }
+
+  .brand-text span {
+    display: none;
+  }
+
+  .profile-info,
+  .dropdown-arrow {
+    display: none;
+  }
+
+  .quick-create span:last-child {
+    display: none;
+  }
+
+  .quick-create {
+    width: 40px;
+    height: 40px;
+
+    padding: 0;
+
+    justify-content: center;
+  }
+
+}
+
+
+@media (max-width: 450px) {
+
+  .navbar {
+    height: 64px;
+  }
+
+  .brand-logo {
+    width: 36px;
+    height: 36px;
+  }
+
+  .brand-text strong {
+    font-size: 15px;
+  }
+
+  .navbar-actions {
+    gap: 8px;
+  }
+
+}

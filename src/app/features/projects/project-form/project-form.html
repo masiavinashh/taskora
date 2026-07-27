@@ -1,0 +1,209 @@
+<div class="form-page">
+
+  <div class="page-header">
+
+    <div>
+
+      <span class="eyebrow">
+        PROJECT MANAGEMENT
+      </span>
+
+      <h1>
+        {{
+          isEditMode
+            ? 'Edit Project'
+            : 'Create Project'
+        }}
+      </h1>
+
+      <p>
+        {{
+          isEditMode
+            ? 'Update project information.'
+            : 'Create a new project to organize your work.'
+        }}
+      </p>
+
+    </div>
+
+    <a
+      routerLink="/projects"
+      class="back-button">
+
+      ← Back
+
+    </a>
+
+  </div>
+
+
+  <div class="form-card">
+
+    <form
+      [formGroup]="projectForm"
+      (ngSubmit)="onSubmit()">
+
+
+      <div class="form-group">
+
+        <label for="project-name">
+          Project Name
+        </label>
+
+        <input
+          id="project-name"
+          type="text"
+          formControlName="name"
+          placeholder="Enter project name"
+          [class.invalid]="isInvalid('name')"
+        />
+
+        @if (isInvalid('name')) {
+
+          <small>
+            Project name is required.
+          </small>
+
+        }
+
+      </div>
+
+
+      <div class="form-group">
+
+        <label>
+          Description
+        </label>
+
+        <textarea
+          rows="5"
+          formControlName="description"
+          placeholder="Describe your project"
+          [class.invalid]="
+            isInvalid('description')
+          ">
+        </textarea>
+
+        @if (isInvalid('description')) {
+
+          <small>
+            Description must contain at least
+            10 characters.
+          </small>
+
+        }
+
+      </div>
+
+
+      <div class="form-row">
+
+        <div class="form-group">
+
+          <label>
+            Status
+          </label>
+
+          <select
+          formControlName="status"
+          title="Project Status">
+            <option value="Active">
+              Active
+            </option>
+
+            <option value="Completed">
+              Completed
+            </option>
+
+            <option value="On Hold">
+              On Hold
+            </option>
+
+          </select>
+
+        </div>
+
+
+        <div class="form-group">
+
+          <label>
+            Progress (%)
+          </label>
+
+          <input
+            type="number"
+            formControlName="progress"
+            min="0"
+            max="100"
+            title="Progress percentage (0-100)"
+          />
+
+        </div>
+
+      </div>
+
+
+      <div class="form-row">
+
+        <div class="form-group">
+
+          <label>
+            Due Date
+          </label>
+
+          <input
+            type="date"
+            formControlName="dueDate"
+            title="Due date"
+          />
+
+        </div>
+
+
+        <div class="form-group">
+
+          <label>
+            Number of Tasks
+          </label>
+
+          <input
+            type="number"
+            formControlName="taskCount"
+            min="0"
+            title="Number of tasks"
+          />
+
+        </div>
+
+      </div>
+
+
+      <div class="form-actions">
+
+        <a
+          routerLink="/projects"
+          class="cancel-button">
+
+          Cancel
+
+        </a>
+
+        <button
+          type="submit"
+          class="submit-button">
+
+          {{
+            isEditMode
+              ? 'Update Project'
+              : 'Create Project'
+          }}
+
+        </button>
+
+      </div>
+
+    </form>
+
+  </div>
+
+</div>

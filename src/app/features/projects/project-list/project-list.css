@@ -1,0 +1,165 @@
+.page-container {
+  max-width: 1400px;
+  margin: auto;
+  padding: 32px;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.eyebrow {
+  color: #3563e9;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+h1 {
+  margin: 8px 0;
+  font-size: 30px;
+  color: #172033;
+}
+
+.page-header p {
+  margin: 0;
+  color: #64748b;
+}
+
+.primary-button {
+  padding: 11px 18px;
+  color: white;
+  background: #3563e9;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.project-card {
+  padding: 22px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+.project-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.project-icon {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #eff6ff;
+  color: #3563e9;
+  border-radius: 10px;
+  font-weight: 700;
+}
+
+.status {
+  padding: 5px 9px;
+  background: #ecfdf5;
+  color: #059669;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.project-card h2 {
+  margin: 20px 0 8px;
+  font-size: 16px;
+  color: #172033;
+}
+
+.project-card p {
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.project-dates {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin: 20px 0;
+  color: #94a3b8;
+  font-size: 10px;
+}
+
+.project-actions {
+  display: flex;
+  gap: 7px;
+}
+
+.view-button,
+.edit-button,
+.delete-button {
+  padding: 7px 10px;
+  border: none;
+  border-radius: 6px;
+  font-size: 10px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.view-button {
+  background: #eff6ff;
+  color: #3563e9;
+}
+
+.edit-button {
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.delete-button {
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+.empty-state {
+  grid-column: 1 / -1;
+  padding: 60px;
+  text-align: center;
+}
+
+@media (max-width: 1000px) {
+
+  .project-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .page-container {
+    padding: 18px;
+  }
+
+  .page-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+}

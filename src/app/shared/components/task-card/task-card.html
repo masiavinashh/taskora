@@ -1,0 +1,55 @@
+<div class="task-card">
+
+  <div class="task-header">
+
+    <h3>
+      {{ task().title }}
+    </h3>
+
+    <span class="priority">
+
+      {{ task().priority }}
+
+    </span>
+
+  </div>
+
+
+  <p class="description">
+
+    {{ task().description }}
+
+  </p>
+
+
+  <div class="task-meta">
+
+    <span class="status">
+
+      {{ task().status }}
+
+    </span>
+
+    <span class="due-date">
+
+      Due:
+      {{ task().dueDate }}
+
+    </span>
+
+  </div>
+
+
+  <div class="task-footer">
+
+    <span>
+      Project #{{ task().projectId }}
+    </span>
+
+    <span>
+      Created {{ task().createdAt }}
+    </span>
+
+  </div>
+
+</div>

@@ -1,0 +1,104 @@
+<div class="profile-page">
+
+  <div class="page-header">
+
+    <div>
+
+      <span class="eyebrow">
+        ACCOUNT
+      </span>
+
+      <h1>
+        My Profile
+      </h1>
+
+      <p>
+        Manage your personal information.
+      </p>
+
+    </div>
+
+    <a
+      routerLink="/dashboard"
+      class="back-button">
+
+      ← Dashboard
+
+    </a>
+
+  </div>
+
+
+  <div class="profile-card">
+
+    <div class="profile-avatar">
+      A
+    </div>
+
+
+    <div class="profile-info">
+
+      <h2>
+        {{ user.name }}
+      </h2>
+
+      <p>
+        {{ user.email }}
+      </p>
+
+      <span class="role">
+        {{ user.role }}
+      </span>
+
+    </div>
+
+  </div>
+
+
+  <div class="info-card">
+
+    <h2>
+      Account Information
+    </h2>
+
+    <div class="info-row">
+
+      <span>
+        Full Name
+      </span>
+
+      <strong>
+        {{ user.name }}
+      </strong>
+
+    </div>
+
+
+    <div class="info-row">
+
+      <span>
+        Email
+      </span>
+
+      <strong>
+        {{ user.email }}
+      </strong>
+
+    </div>
+
+
+    <div class="info-row">
+
+      <span>
+        Role
+      </span>
+
+      <strong>
+        {{ user.role }}
+      </strong>
+
+    </div>
+
+  </div>
+
+</div>

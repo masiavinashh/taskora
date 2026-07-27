@@ -1,0 +1,85 @@
+.sidebar {
+  width: 240px;
+  min-height: calc(100vh - 72px);
+  padding: 25px 16px;
+  box-sizing: border-box;
+  background: #ffffff;
+  border-right: 1px solid #e2e8f0;
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-section {
+  margin-bottom: 30px;
+}
+
+.section-title {
+  display: block;
+  margin: 0 12px 12px;
+  color: #94a3b8;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 12px;
+  margin-bottom: 5px;
+  color: #64748b;
+  border-radius: 9px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.menu-item:hover {
+  background: #f1f5f9;
+  color: #3563e9;
+}
+
+.menu-item.active {
+  background: #eff6ff;
+  color: #3563e9;
+}
+
+.menu-icon {
+  width: 22px;
+  text-align: center;
+  font-size: 17px;
+}
+
+.sidebar-footer {
+  margin-top: auto;
+}
+
+.upgrade-card {
+  padding: 18px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+.upgrade-card strong {
+  color: #172033;
+}
+
+.upgrade-card p {
+  margin: 8px 0 14px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.upgrade-card button {
+  width: 100%;
+  padding: 9px;
+  border: none;
+  border-radius: 7px;
+  background: #3563e9;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+}
